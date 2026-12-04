@@ -1,5 +1,5 @@
 # EX. No.3.1. CREATE 3D MODEL FROM ORTHOGRAPHIC PROJECTION
-## DATE:
+## DATE:4/12/2026
 
 ## AIM:
 To create a 3D model from given orthographic projection.
@@ -41,6 +41,8 @@ To create a 3D model from given orthographic projection.
 ![image](https://user-images.githubusercontent.com/113594316/198551872-276f8b80-bea8-4d4a-b2e8-bfdcd1e9d3cc.png)
 
 ## OUTPUT:
+<img width="1917" height="1013" alt="Screenshot 2026-11-28 162253" src="https://github.com/user-attachments/assets/20f1d507-f02e-4a76-8c99-762486d90360" />
+<img width="1917" height="982" alt="Screenshot 2026-11-28 144611" src="https://github.com/user-attachments/assets/0358b729-d7d7-46c0-9bbf-63bbaed2d0e9" />
 
 ## RESULT:
 Thus, 3D model is created from orthographic projection.
